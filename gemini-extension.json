@@ -1,0 +1,10 @@
+{
+  "name": "benvi",
+  "version": "1.0.0",
+  "description": "Shared-expense ledger for AI assistants: receipt OCR, duplicate blocking, and exact bill splits.",
+  "mcpServers": {
+    "benvi": {
+      "httpUrl": "https://benvi.dev/mcp"
+    }
+  }
+}

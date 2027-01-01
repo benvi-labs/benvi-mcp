@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.benvi/benvi",
+  "title": "Benvi",
+  "description": "Shared-expense ledger for AI assistants: receipt OCR, duplicate blocking, and exact bill splits.",
+  "version": "1.0.0",
+  "websiteUrl": "https://benvi.dev",
+  "repository": {
+    "url": "https://github.com/benvi-labs/benvi-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://benvi.dev/mcp"
+    }
+  ]
+}
