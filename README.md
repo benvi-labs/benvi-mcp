@@ -25,9 +25,13 @@
 1. Open **Settings → Connectors → Add custom connector**.
 2. Enter `https://benvi.dev/mcp` and complete OAuth sign-in.
 
-### ChatGPT & Codex
+### ChatGPT, OpenAI Dots & Codex
 1. Open **Plugins → Add custom MCP server** (or install **Benvi** from the Plugins Directory).
-2. Enter `https://benvi.dev/mcp` and complete OAuth sign-in.
+2. Enter `https://benvi.dev/mcp` and complete OAuth sign-in — connected plugins are automatically available in ChatGPT, OpenAI Dots (`chatgpt.com/dots`), and Codex.
+
+### Instinct (`instinct.com`)
+1. Open `https://app.instinct.com` → **Settings → Connected apps / MCP connections** and enter `https://benvi.dev/mcp` (or text Instinct: *"Connect to Benvi's MCP server at https://benvi.dev/mcp and send me the sign-in link"*).
+2. Approve Google OAuth sign-in on the Benvi consent page.
 
 ### Grok & Cursor
 Add Benvi to your MCP configuration and approve the OAuth 2.1 PKCE prompt:
