@@ -1,5 +1,7 @@
 # Benvi — Shared-Expense Ledger MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-benvi-labs-benvi-mcp-6b50773c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-benvi-labs-benvi-mcp-6b50773c)
+
 **Benvi** ([benvi.dev](https://benvi.dev)) is an agent-native shared-expense ledger exposed over the **Model Context Protocol (MCP)**. Connect any MCP-compatible AI assistant to `https://benvi.dev/mcp` to scan restaurant bills and order emails, block duplicate entries, prorate taxes and fees across exact dishes, manage trip and flatmate groups, and track who owes whom across currencies.
 
 - **Remote MCP Endpoint:** `https://benvi.dev/mcp` (`streamable-http`, MCP `2025-11-25`)
